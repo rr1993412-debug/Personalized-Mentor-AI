@@ -1,0 +1,38 @@
+\nAI PERSONALIZED MENTOR | AI-AG-007
+================================================
+\nLearners: [{'learner_id': 'L001', 'name': 'Asha Kumar', 'level': 'Intermediate'}, {'learner_id': 'L002', 'name': 'Arun Raj', 'level': 'Beginner'}, {'learner_id': 'L003', 'name': 'Meena Devi', 'level': 'Advanced'}]
+\nTop recommendations:
+1. Statistics for Data Science [Intermediate] - 64.4%
+   Reason: helps strengthen a focus area
+2. Pandas for Data Analysis [Intermediate] - 56.2%
+   Reason: matches your interests; continue your current learning
+3. Build an AI Portfolio Project [Advanced] - 53.3%
+   Reason: matches your interests
+4. Data Visualization with Matplotlib [Intermediate] - 35.6%
+   Reason: matches your interests
+5. Deep Learning Essentials [Advanced] - 35.4%
+   Reason: matches your interests
+\nLearning path: Asha Kumar | 23.5 hours
+  1. Statistics for Data Science (180 min)
+  2. Pandas for Data Analysis (150 min)
+  3. Build an AI Portfolio Project (240 min)
+  4. Data Visualization with Matplotlib (90 min)
+  5. Deep Learning Essentials (240 min)
+  6. Machine Learning Fundamentals (300 min)
+  7. Python Problem Solving (90 min)
+  8. SQL for Data Science (120 min)
+\nProgress: {
+  "learner_name": "Asha Kumar",
+  "completed_count": 2,
+  "in_progress_count": 1,
+  "total_content": 12,
+  "completion_percentage": 16.7,
+  "hours_completed": 3.0,
+  "hours_in_progress": 2.5,
+  "feedback": [
+    "Good start. Keep a steady learning routine and complete one topic at a time.",
+    "Suggested focus areas: Mathematics, Statistics.",
+    "Suggested next lesson: Statistics for Data Science."
+  ]
+}
+\nReport exported to: /mnt/data/AI_Personalized_Mentor_DAS016420/outputs/L001_learning_report.json
